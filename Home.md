@@ -15,6 +15,9 @@ Each character sprite has 12 variations in the following order:
 
 Possible directions of movement:
 * Forward Walking
+
+### Window Settings
+* Window size can be manipulated using the Community_Basic plugin that is already installed.
 * Left Walking
 * Right Walking
 * Backwards Walking
